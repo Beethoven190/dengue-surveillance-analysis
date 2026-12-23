@@ -1,0 +1,13 @@
+# Source data and derived tabular data
+*.csv
+*.xlsx
+
+# Local and generated files not selected for the portfolio
+charts/
+charts_new/
+*.pdf
+*.tmp
+*.log
+__pycache__/
+.venv/
+venv/
